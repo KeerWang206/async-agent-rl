@@ -1,0 +1,6563 @@
+[
+  {
+    "idx": 563,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 22.99,
+    "cap": 60.0,
+    "options": {
+      "color": "white",
+      "fit type": "women",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "white",
+      "fit type": "women",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1776,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 96.0,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5919,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 58.28684239048573,
+    "cap": 80.0,
+    "options": {
+      "color": "red",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "red",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 529,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 1.6200451487715657,
+    "cap": 30.0,
+    "options": {
+      "size": "x-large"
+    },
+    "picked": {
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6760,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 23.29,
+    "cap": 50.0,
+    "options": {
+      "color": "white",
+      "size": "9.5"
+    },
+    "picked": {
+      "color": "white",
+      "size": "9.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 55,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 88.51,
+    "cap": 110.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1092,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4628,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.090136511681363,
+    "cap": 40.0,
+    "options": {
+      "color": "gray",
+      "size": "3x"
+    },
+    "picked": {
+      "color": "gray",
+      "size": "3x"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6572,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 34.0,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3959,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 12.99,
+    "cap": 40.0,
+    "options": {
+      "color": "rose"
+    },
+    "picked": {
+      "color": "rose"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4222,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 119.0,
+    "cap": 130.0,
+    "options": {
+      "size": "4-light"
+    },
+    "picked": {
+      "size": "4-light"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5166,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.77,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 978,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 25.49,
+    "cap": 60.0,
+    "options": {
+      "flavor name": "bbq"
+    },
+    "picked": {
+      "flavor name": "bbq"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1838,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 199.99,
+    "cap": 230.0,
+    "options": {
+      "color": "black and brass"
+    },
+    "picked": {
+      "color": "black and brass"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 773,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 235.09,
+    "cap": 270.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3639,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 46.0,
+    "cap": 70.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2866,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 5.99,
+    "cap": 40.0,
+    "options": {
+      "color": "pink"
+    },
+    "picked": {
+      "color": "pink"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5380,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 30.179495244780384,
+    "cap": 70.0,
+    "options": {
+      "color": "black",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "black",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2752,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.2,
+    "cap": 20.0,
+    "options": {
+      "style": "acne am face treatment with benzoyl peroxide"
+    },
+    "picked": {
+      "style": "acne am face treatment with benzoyl peroxide"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 803,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 40.0,
+    "options": {
+      "color": "dark heather",
+      "fit type": "men",
+      "size": "xx-large"
+    },
+    "picked": {
+      "color": "dark heather",
+      "fit type": "men",
+      "size": "xx-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1539,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.82,
+    "cap": 40.0,
+    "options": {
+      "color": "navy",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "navy",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 240,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.95,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1065,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 63.05,
+    "cap": 100.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5435,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.99,
+    "cap": 50.0,
+    "options": {
+      "color": "purple"
+    },
+    "picked": {
+      "color": "purple"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4979,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.9,
+    "cap": 50.0,
+    "options": {
+      "color": "luckygoo4796",
+      "size": "20x24in+20x48in"
+    },
+    "picked": {
+      "color": "luckygoo4796",
+      "size": "20x24in+20x48in"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3380,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 36.80557571726679,
+    "cap": 70.0,
+    "options": {
+      "color": "slate",
+      "size": "small"
+    },
+    "picked": {
+      "color": "slate",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3393,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.286857224715889,
+    "cap": 40.0,
+    "options": {
+      "color": "158- white",
+      "size": "large"
+    },
+    "picked": {
+      "color": "158- white",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5366,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.99,
+    "cap": 50.0,
+    "options": {
+      "size": "4 shelves"
+    },
+    "picked": {
+      "size": "4 shelves"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3457,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.99,
+    "cap": 20.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6167,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 376.46,
+    "cap": 410.0,
+    "options": {
+      "color": "charcoal",
+      "size": "full"
+    },
+    "picked": {
+      "color": "charcoal",
+      "size": "full"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1163,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 197,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 34.63,
+    "cap": 70.0,
+    "options": {
+      "color": "h"
+    },
+    "picked": {
+      "color": "h"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1559,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 24.99,
+    "cap": 60.0,
+    "options": {
+      "color": "navy blue",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "navy blue",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4082,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.0,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5831,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 52.8167870469751,
+    "cap": 80.0,
+    "options": {
+      "color": "gray | navy",
+      "size": "9.5"
+    },
+    "picked": {
+      "color": "gray | navy",
+      "size": "9.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3350,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 26.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4195,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 26.99,
+    "cap": 60.0,
+    "options": {
+      "color": "black"
+    },
+    "picked": {
+      "color": "black"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3680,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 14.781473617396166,
+    "cap": 40.0,
+    "options": {
+      "color": "a01#red",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "a01#red",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1596,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 149.99,
+    "cap": 180.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4471,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 37.053525140164595,
+    "cap": 70.0,
+    "options": {
+      "size": "5-5.5"
+    },
+    "picked": {
+      "size": "5-5.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6315,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 22.99,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 389,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 55.0,
+    "cap": 90.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6074,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.204802412351242,
+    "cap": 30.0,
+    "options": {
+      "color": "gold",
+      "size": "40mm"
+    },
+    "picked": {
+      "color": "gold",
+      "size": "40mm"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 813,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.95,
+    "cap": 40.0,
+    "options": {
+      "size": "small"
+    },
+    "picked": {
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6700,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4207,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.99,
+    "cap": 40.0,
+    "options": {
+      "color": "4 pieces"
+    },
+    "picked": {
+      "color": "4 pieces"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4366,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 43.0,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6736,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 79.63,
+    "cap": 90.0,
+    "options": {
+      "size": "8 inch"
+    },
+    "picked": {
+      "size": "8 inch"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3153,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1624,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.96,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 846,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 48.99,
+    "cap": 70.0,
+    "options": {
+      "color": "z-burgundy",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "z-burgundy",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2821,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 12.591413696325965,
+    "cap": 50.0,
+    "options": {
+      "color": "blue",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "blue",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3804,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 179.99,
+    "cap": 210.0,
+    "options": {
+      "style": "mattress"
+    },
+    "picked": {
+      "style": "mattress"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1971,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 1099.95,
+    "cap": 1000000,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1568,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 155.7,
+    "cap": 190.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5970,
+    "stopped": "click[buy now]",
+    "score": 0.75,
+    "done": true,
+    "price": 79.0,
+    "cap": 110.0,
+    "options": {
+      "color": "blackened bronze"
+    },
+    "picked": {
+      "color": "blackened bronze"
+    },
+    "target": true,
+    "matched": true,
+    "won": false
+  },
+  {
+    "idx": 2627,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1029,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 45,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 36.69,
+    "cap": 60.0,
+    "options": {
+      "color": "2"
+    },
+    "picked": {
+      "color": "2"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5786,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 42.99,
+    "cap": 80.0,
+    "options": {
+      "flavor name": "chocolate (12-pack)"
+    },
+    "picked": {
+      "flavor name": "chocolate (12-pack)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1222,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 14.95,
+    "cap": 30.0,
+    "options": {
+      "size": "36\" x 16\""
+    },
+    "picked": {
+      "size": "36\" x 16\""
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5575,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.29,
+    "cap": 20.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3089,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 14.99,
+    "cap": 50.0,
+    "options": {
+      "color": "yellow",
+      "size": "large"
+    },
+    "picked": {
+      "color": "yellow",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6841,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4109,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 226.2,
+    "cap": 250.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5125,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.9,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 785,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.29,
+    "cap": 20.0,
+    "options": {
+      "color": "red"
+    },
+    "picked": {
+      "color": "red"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5052,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 269.99,
+    "cap": 300.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 574,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 381.81,
+    "cap": 400.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5110,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.53,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3755,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 474.75,
+    "cap": 510.0,
+    "options": {
+      "color": "grey"
+    },
+    "picked": {
+      "color": "grey"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6281,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4896,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 549.99,
+    "cap": 580.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2498,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 128.32921049708034,
+    "cap": 160.0,
+    "options": {
+      "color": "9 pack pocket tee slub",
+      "size": "small"
+    },
+    "picked": {
+      "color": "9 pack pocket tee slub",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2859,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 26.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 221,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.97,
+    "cap": 50.0,
+    "options": {
+      "scent": "acne body spray"
+    },
+    "picked": {
+      "scent": "acne body spray"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1123,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.99,
+    "cap": 30.0,
+    "options": {
+      "color": "gray",
+      "size": "xx-large"
+    },
+    "picked": {
+      "color": "gray",
+      "size": "xx-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6103,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 18.5,
+    "cap": 50.0,
+    "options": {
+      "color": "grey",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "grey",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4172,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5908,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.89,
+    "cap": 30.0,
+    "options": {
+      "size": "0.7mm"
+    },
+    "picked": {
+      "size": "0.7mm"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4440,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6584,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 29.99,
+    "cap": 50.0,
+    "options": {
+      "color": "eausb512-rose gold",
+      "size": "512gb"
+    },
+    "picked": {
+      "color": "eausb512-rose gold",
+      "size": "512gb"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6743,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {
+      "size": "6"
+    },
+    "picked": {
+      "size": "6"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1545,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 34.44,
+    "cap": 50.0,
+    "options": {
+      "flavor name": "smokehouse",
+      "size": "4.25 ounce (pack of 1)"
+    },
+    "picked": {
+      "flavor name": "smokehouse",
+      "size": "4.25 ounce (pack of 1)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4904,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.59,
+    "cap": 40.0,
+    "options": {
+      "color": "electroplate pink-11"
+    },
+    "picked": {
+      "color": "electroplate pink-11"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4275,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 490.99,
+    "cap": 520.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5915,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.49,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3716,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 120.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1812,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1718,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.925080500580286,
+    "cap": 50.0,
+    "options": {
+      "color": "grey",
+      "size": "8-9"
+    },
+    "picked": {
+      "color": "grey",
+      "size": "8-9"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3688,
+    "stopped": "click[buy now]",
+    "score": 0.8,
+    "done": true,
+    "price": 41.91573723166213,
+    "cap": 60.0,
+    "options": {
+      "color": "2005grey",
+      "size": "9.5"
+    },
+    "picked": {
+      "color": "2005grey",
+      "size": "9.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": false
+  },
+  {
+    "idx": 2434,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.99,
+    "cap": 40.0,
+    "options": {
+      "size": "50ml"
+    },
+    "picked": {
+      "size": "50ml"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3011,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 12.99,
+    "cap": 50.0,
+    "options": {
+      "color": "soft grey"
+    },
+    "picked": {
+      "color": "soft grey"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1131,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 520.0,
+    "cap": 550.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6684,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.724881982344273,
+    "cap": 40.0,
+    "options": {
+      "color": "154- gray",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "154- gray",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 607,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.98,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 962,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.95,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 831,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4492,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.6,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 914,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 50.0,
+    "options": {
+      "color": "bronze",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "bronze",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4740,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 30.0,
+    "options": {
+      "color": "001 zebra print"
+    },
+    "picked": {
+      "color": "001 zebra print"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3665,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 169.99,
+    "cap": 190.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4146,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 89.0,
+    "cap": 110.0,
+    "options": {
+      "size": "26 inch"
+    },
+    "picked": {
+      "size": "26 inch"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5057,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 42.99,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 286,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.0,
+    "cap": 40.0,
+    "options": {
+      "size": "4.2 ounce (pack of 1)"
+    },
+    "picked": {
+      "size": "4.2 ounce (pack of 1)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1694,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.5,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5198,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 71.3,
+    "cap": 90.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4916,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.19,
+    "cap": 30.0,
+    "options": {
+      "color": "red",
+      "size": "5x-large"
+    },
+    "picked": {
+      "color": "red",
+      "size": "5x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6063,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 64.99,
+    "cap": 100.0,
+    "options": {
+      "size": "1 pack"
+    },
+    "picked": {
+      "size": "1 pack"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2158,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {
+      "size": "40x40cm | 15.7x15.7in"
+    },
+    "picked": {
+      "size": "40x40cm | 15.7x15.7in"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6415,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1463,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 23.99,
+    "cap": 60.0,
+    "options": {
+      "size": "2 ounce"
+    },
+    "picked": {
+      "size": "2 ounce"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6629,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 25.99,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1069,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 14.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1480,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 22.78,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6288,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3968,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 389.99,
+    "cap": 400.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 309,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 169.99,
+    "cap": 200.0,
+    "options": {
+      "size": "23.6\"w x 15.7\"d x 29.3\"h"
+    },
+    "picked": {
+      "size": "23.6\"w x 15.7\"d x 29.3\"h"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1591,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 353.26,
+    "cap": 390.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5704,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.98,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3436,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.9,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 375,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5674,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 33.0,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6219,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {
+      "color": "red"
+    },
+    "picked": {
+      "color": "red"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3776,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 54.95,
+    "cap": 80.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5439,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5687,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 84.95,
+    "cap": 100.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2778,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.968095464463563,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5548,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1316,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 59.99,
+    "cap": 90.0,
+    "options": {
+      "color": "white"
+    },
+    "picked": {
+      "color": "white"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6425,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 989,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.293227453765057,
+    "cap": 50.0,
+    "options": {
+      "color": "navy",
+      "size": "large"
+    },
+    "picked": {
+      "color": "navy",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4601,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 23.7883078614637,
+    "cap": 50.0,
+    "options": {
+      "color": "gray",
+      "size": "5x-large"
+    },
+    "picked": {
+      "color": "gray",
+      "size": "5x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5256,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 24.95,
+    "cap": 50.0,
+    "options": {
+      "style": "truffle collection chocolate"
+    },
+    "picked": {
+      "style": "truffle collection chocolate"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 365,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 22.99,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2692,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5770,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 55.0,
+    "cap": 90.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3893,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.99,
+    "cap": 50.0,
+    "options": {
+      "color": "black",
+      "size": "18''x18''"
+    },
+    "picked": {
+      "color": "black",
+      "size": "18''x18''"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6180,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.95,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3466,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 889,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 22.92155864431133,
+    "cap": 40.0,
+    "options": {
+      "color": "patina green",
+      "size": "xx-large"
+    },
+    "picked": {
+      "color": "patina green",
+      "size": "xx-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2401,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.95,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1523,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 38.99,
+    "cap": 50.0,
+    "options": {
+      "flavor": "variety - sweet & savory",
+      "size": "2.3 ounce (pack of 4)"
+    },
+    "picked": {
+      "flavor": "variety - sweet & savory",
+      "size": "2.3 ounce (pack of 4)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6073,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 26.54705554488379,
+    "cap": 60.0,
+    "options": {
+      "color": "black",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "black",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2873,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.59,
+    "cap": 40.0,
+    "options": {
+      "size": "32 fl oz (pack of 1)"
+    },
+    "picked": {
+      "size": "32 fl oz (pack of 1)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2320,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.993428457943285,
+    "cap": 50.0,
+    "options": {
+      "size": "medium"
+    },
+    "picked": {
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4933,
+    "stopped": "click[buy now]",
+    "score": 0.8333333333333334,
+    "done": true,
+    "price": 39.99,
+    "cap": 50.0,
+    "options": {
+      "color": "fashion black girl02",
+      "size": "12x18 inch"
+    },
+    "picked": {
+      "color": "fashion black girl02",
+      "size": "12x18 inch"
+    },
+    "target": true,
+    "matched": true,
+    "won": false
+  },
+  {
+    "idx": 1279,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5072,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.69656140986689,
+    "cap": 30.0,
+    "options": {
+      "color": "c1-black",
+      "size": "large"
+    },
+    "picked": {
+      "color": "c1-black",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6375,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.97,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5408,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 28.770992017402307,
+    "cap": 60.0,
+    "options": {
+      "color": "oatmeal heather",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "oatmeal heather",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5900,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 329.89,
+    "cap": 350.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6537,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 134.0,
+    "cap": 170.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4888,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.99,
+    "cap": 40.0,
+    "options": {
+      "color": "green",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "green",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3103,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 22.16,
+    "cap": 40.0,
+    "options": {
+      "color": "beige 1 pair"
+    },
+    "picked": {
+      "color": "beige 1 pair"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3161,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 99.9,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3960,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.836164879640354,
+    "cap": 50.0,
+    "options": {
+      "color": "a-pink",
+      "size": "large"
+    },
+    "picked": {
+      "color": "a-pink",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1238,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.99,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5536,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 69.99,
+    "cap": 90.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5825,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 49.99,
+    "cap": 80.0,
+    "options": {
+      "color": "navy red"
+    },
+    "picked": {
+      "color": "navy red"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2108,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 29.95,
+    "cap": 60.0,
+    "options": {
+      "flavor name": "dark chocolate coconut almond"
+    },
+    "picked": {
+      "flavor name": "dark chocolate coconut almond"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2333,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 22.9,
+    "cap": 60.0,
+    "options": {
+      "color": "yellow"
+    },
+    "picked": {
+      "color": "yellow"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2457,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.96,
+    "cap": 50.0,
+    "options": {
+      "size": "5 packs"
+    },
+    "picked": {
+      "size": "5 packs"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4581,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.99,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6905,
+    "stopped": "click[buy now]",
+    "score": 0.8571428571428571,
+    "done": true,
+    "price": 34.78764708444854,
+    "cap": 70.0,
+    "options": {
+      "color": "black2626",
+      "size": "9"
+    },
+    "picked": {
+      "color": "black2626",
+      "size": "9"
+    },
+    "target": true,
+    "matched": true,
+    "won": false
+  },
+  {
+    "idx": 3490,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2868,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 374.63,
+    "cap": 390.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1514,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 699.99,
+    "cap": 720.0,
+    "options": {
+      "color": "black"
+    },
+    "picked": {
+      "color": "black"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2792,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 45.99,
+    "cap": 70.0,
+    "options": {
+      "size": "1 pack"
+    },
+    "picked": {
+      "size": "1 pack"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2308,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 90.79,
+    "cap": 130.0,
+    "options": {
+      "color": "concrete gray"
+    },
+    "picked": {
+      "color": "concrete gray"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2748,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 1199.0,
+    "cap": 1000000,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2655,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 55.25,
+    "cap": 90.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3620,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 12.95,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5528,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.99,
+    "cap": 60.0,
+    "options": {
+      "scent": "open+ful+dove+shahi+qamar+ragh"
+    },
+    "picked": {
+      "scent": "open+ful+dove+shahi+qamar+ragh"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4509,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 94.99,
+    "cap": 130.0,
+    "options": {
+      "color": "oval-black"
+    },
+    "picked": {
+      "color": "oval-black"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 338,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 2418.74,
+    "cap": 1000000,
+    "options": {
+      "color": "bark grey"
+    },
+    "picked": {
+      "color": "bark grey"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5311,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5603,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 59.99,
+    "cap": 80.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5796,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.95,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5098,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.49,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5420,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 188.99,
+    "cap": 200.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 168,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 69.97,
+    "cap": 100.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5438,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.5,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6215,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.99,
+    "cap": 40.0,
+    "options": {
+      "color": "white (snap button closure)"
+    },
+    "picked": {
+      "color": "white (snap button closure)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2683,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 33.1,
+    "cap": 70.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1237,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3861,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 4.99,
+    "cap": 40.0,
+    "options": {
+      "color": "b"
+    },
+    "picked": {
+      "color": "b"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1038,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 43.99058447346037,
+    "cap": 70.0,
+    "options": {
+      "color": "heather grey",
+      "size": "small"
+    },
+    "picked": {
+      "color": "heather grey",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4972,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5663,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 39.95,
+    "cap": 70.0,
+    "options": {
+      "color": "heather grey",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "heather grey",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 875,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 8.1,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2336,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 361.26,
+    "cap": 380.0,
+    "options": {
+      "size": "50cm(19.7in)"
+    },
+    "picked": {
+      "size": "50cm(19.7in)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4981,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 31.01,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4289,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 35.5,
+    "cap": 60.0,
+    "options": {
+      "scent": "floral",
+      "size": "1.6 ounce (pack of 1)"
+    },
+    "picked": {
+      "scent": "floral",
+      "size": "1.6 ounce (pack of 1)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2473,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 8.39,
+    "cap": 20.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4589,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5959,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 174.99,
+    "cap": 210.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4638,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1083,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 40.0,
+    "options": {
+      "color": "royal blue",
+      "fit type": "men",
+      "size": "2t"
+    },
+    "picked": {
+      "color": "royal blue",
+      "fit type": "men",
+      "size": "2t"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3985,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 28.98,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2738,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 25.99,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3671,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 238.99,
+    "cap": 250.0,
+    "options": {
+      "color": "light grey"
+    },
+    "picked": {
+      "color": "light grey"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5521,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 4.99,
+    "cap": 30.0,
+    "options": {
+      "color": "pink light blue",
+      "size": "26 inch x 10 inch"
+    },
+    "picked": {
+      "color": "pink light blue",
+      "size": "26 inch x 10 inch"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3805,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.99,
+    "cap": 50.0,
+    "options": {
+      "color": "asphalt",
+      "fit type": "men",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "asphalt",
+      "fit type": "men",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2133,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 47.29286070289098,
+    "cap": 80.0,
+    "options": {
+      "color": "navy combi",
+      "size": "7 wide"
+    },
+    "picked": {
+      "color": "navy combi",
+      "size": "7 wide"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2000,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5001,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 129.59,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3315,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1431,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 121.99,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 709,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.99,
+    "cap": 40.0,
+    "options": {
+      "size": "12 count (pack of 1)"
+    },
+    "picked": {
+      "size": "12 count (pack of 1)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4153,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6443,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 59.99,
+    "cap": 90.0,
+    "options": {
+      "color": "pink",
+      "size": "xx-large"
+    },
+    "picked": {
+      "color": "pink",
+      "size": "xx-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1577,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 4.29,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1392,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 47.78,
+    "cap": 80.0,
+    "options": {
+      "size": "10 inch"
+    },
+    "picked": {
+      "size": "10 inch"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2073,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 73.95,
+    "cap": 110.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4907,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 27.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6755,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 27.95,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 926,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 39.99,
+    "cap": 70.0,
+    "options": {
+      "size": "small size"
+    },
+    "picked": {
+      "size": "small size"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5376,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.04,
+    "cap": 50.0,
+    "options": {
+      "flavor name": "dark chocolate"
+    },
+    "picked": {
+      "flavor name": "dark chocolate"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1879,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 113.99,
+    "cap": 140.0,
+    "options": {
+      "color": "2-light-gd",
+      "size": "1-pack"
+    },
+    "picked": {
+      "color": "2-light-gd",
+      "size": "1-pack"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5833,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 647,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 840.99,
+    "cap": 880.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2517,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2483,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 291.9,
+    "cap": 330.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5351,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1425,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.99,
+    "cap": 50.0,
+    "options": {
+      "size": "green"
+    },
+    "picked": {
+      "size": "green"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 689,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5279,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 599.0,
+    "cap": 630.0,
+    "options": {
+      "color": "ntg 3.0"
+    },
+    "picked": {
+      "color": "ntg 3.0"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2989,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 29.95,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2402,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 59.5,
+    "cap": 80.0,
+    "options": {
+      "color": "overcast blue",
+      "size": "34w x 30l"
+    },
+    "picked": {
+      "color": "overcast blue",
+      "size": "34w x 30l"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1631,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 284.99,
+    "cap": 320.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5260,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 18.36,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5406,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.69,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4493,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {
+      "color": "dark brown"
+    },
+    "picked": {
+      "color": "dark brown"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5645,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.39,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2314,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 52.99,
+    "cap": 80.0,
+    "options": {
+      "color": "white"
+    },
+    "picked": {
+      "color": "white"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3997,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.357578915393102,
+    "cap": 40.0,
+    "options": {
+      "color": "yellow-a",
+      "size": "11.5"
+    },
+    "picked": {
+      "color": "yellow-a",
+      "size": "11.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5790,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.79,
+    "cap": 40.0,
+    "options": {
+      "color": "orange",
+      "size": "3x-large"
+    },
+    "picked": {
+      "color": "orange",
+      "size": "3x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4552,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 28.99,
+    "cap": 60.0,
+    "options": {
+      "color": "blush"
+    },
+    "picked": {
+      "color": "blush"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4435,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 596.71,
+    "cap": 630.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5026,
+    "stopped": "click[buy now]",
+    "score": 0.8333333333333334,
+    "done": true,
+    "price": 169.99,
+    "cap": 180.0,
+    "options": {
+      "color": "wood grains tv stand for 70 inch tv"
+    },
+    "picked": {
+      "color": "wood grains tv stand for 70 inch tv"
+    },
+    "target": true,
+    "matched": true,
+    "won": false
+  },
+  {
+    "idx": 1576,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 82.99,
+    "cap": 120.0,
+    "options": {
+      "color": "brown",
+      "size": "no shelf"
+    },
+    "picked": {
+      "color": "brown",
+      "size": "no shelf"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 615,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.99,
+    "cap": 50.0,
+    "options": {
+      "color": "black",
+      "size": "3x-large"
+    },
+    "picked": {
+      "color": "black",
+      "size": "3x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1187,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 24.99,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4215,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 219.0,
+    "cap": 240.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4184,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 29.99,
+    "cap": 60.0,
+    "options": {
+      "flavor name": "teriyaki"
+    },
+    "picked": {
+      "flavor name": "teriyaki"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3370,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 99.99,
+    "cap": 130.0,
+    "options": {
+      "size": "areca"
+    },
+    "picked": {
+      "size": "areca"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1643,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 95.99,
+    "cap": 130.0,
+    "options": {
+      "color": "type 4-yellow"
+    },
+    "picked": {
+      "color": "type 4-yellow"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4810,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 23.45,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4873,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 103.6555644413969,
+    "cap": 140.0,
+    "options": {
+      "size": "11 wide"
+    },
+    "picked": {
+      "size": "11 wide"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3559,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1939,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 884.03,
+    "cap": 910.0,
+    "options": {
+      "color": "39x74"
+    },
+    "picked": {
+      "color": "39x74"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4012,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 43.59,
+    "cap": 80.0,
+    "options": {
+      "color": "multi 9",
+      "size": "small"
+    },
+    "picked": {
+      "color": "multi 9",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6800,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.05,
+    "cap": 50.0,
+    "options": {
+      "style": "color correcting"
+    },
+    "picked": {
+      "style": "color correcting"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6582,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 12.994050730899524,
+    "cap": 40.0,
+    "options": {
+      "color": "black",
+      "size": "xx-large"
+    },
+    "picked": {
+      "color": "black",
+      "size": "xx-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5293,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 305.91,
+    "cap": 330.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2843,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.49,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6065,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 27.86129909851664,
+    "cap": 60.0,
+    "options": {
+      "color": "black",
+      "size": "9"
+    },
+    "picked": {
+      "color": "black",
+      "size": "9"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5529,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 25.49,
+    "cap": 40.0,
+    "options": {
+      "size": "15 pound (pack of 1)"
+    },
+    "picked": {
+      "size": "15 pound (pack of 1)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1730,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4147,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 23.53028609567768,
+    "cap": 50.0,
+    "options": {
+      "size": "7.5"
+    },
+    "picked": {
+      "size": "7.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3335,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.49,
+    "cap": 50.0,
+    "options": {
+      "color": "red braided",
+      "size": "1-pack"
+    },
+    "picked": {
+      "color": "red braided",
+      "size": "1-pack"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3803,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 120.0,
+    "options": {
+      "color": "20 pack"
+    },
+    "picked": {
+      "color": "20 pack"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1818,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 208.99,
+    "cap": 230.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4145,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 24.59,
+    "cap": 60.0,
+    "options": {
+      "size": "5x5ft"
+    },
+    "picked": {
+      "size": "5x5ft"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1166,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 48.0,
+    "cap": 80.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3182,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2001,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 55.19,
+    "cap": 90.0,
+    "options": {
+      "color": "semi flush mount"
+    },
+    "picked": {
+      "color": "semi flush mount"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3993,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.99,
+    "cap": 40.0,
+    "options": {
+      "color": "love heart flower"
+    },
+    "picked": {
+      "color": "love heart flower"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3357,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.249755616670052,
+    "cap": 20.0,
+    "options": {
+      "color": "white",
+      "size": "large"
+    },
+    "picked": {
+      "color": "white",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6468,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {
+      "color": "scissors white"
+    },
+    "picked": {
+      "color": "scissors white"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1416,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.99,
+    "cap": 30.0,
+    "options": {
+      "color": "black"
+    },
+    "picked": {
+      "color": "black"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 651,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.61,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4729,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 33.21267981286273,
+    "cap": 70.0,
+    "options": {
+      "color": "black multi",
+      "size": "small"
+    },
+    "picked": {
+      "color": "black multi",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1698,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.99,
+    "cap": 50.0,
+    "options": {
+      "color": "purple"
+    },
+    "picked": {
+      "color": "purple"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1138,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 65.99,
+    "cap": 90.0,
+    "options": {
+      "color": "gold"
+    },
+    "picked": {
+      "color": "gold"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1759,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 1514.48,
+    "cap": 1000000,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3567,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6088,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.651520651976128,
+    "cap": 40.0,
+    "options": {
+      "color": "b-grey-thumbhole",
+      "size": "small"
+    },
+    "picked": {
+      "color": "b-grey-thumbhole",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1565,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1937,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 31.39,
+    "cap": 50.0,
+    "options": {
+      "color": "wood grain5goo6823",
+      "size": "49x59in"
+    },
+    "picked": {
+      "color": "wood grain5goo6823",
+      "size": "49x59in"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6741,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 110.54,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 940,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 48.7060141156029,
+    "cap": 80.0,
+    "options": {
+      "color": "light grey",
+      "size": "12"
+    },
+    "picked": {
+      "color": "light grey",
+      "size": "12"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6695,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 3.4391218059779685,
+    "cap": 40.0,
+    "options": {
+      "color": "hot pink",
+      "size": "xx-large"
+    },
+    "picked": {
+      "color": "hot pink",
+      "size": "xx-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1452,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 1.4046379452120799,
+    "cap": 40.0,
+    "options": {
+      "color": "b21-a",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "b21-a",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3707,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 311.5,
+    "cap": 330.0,
+    "options": {
+      "color": "beige"
+    },
+    "picked": {
+      "color": "beige"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4426,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 24.35,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4833,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 329.0,
+    "cap": 340.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4464,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.6,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1925,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 309.9,
+    "cap": 340.0,
+    "options": {
+      "color": "navy"
+    },
+    "picked": {
+      "color": "navy"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5120,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 1200.0,
+    "cap": 1000000,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1224,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 28.05386589934303,
+    "cap": 60.0,
+    "options": {
+      "color": "forest green",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "forest green",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6138,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 120.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1171,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 119.99,
+    "cap": 150.0,
+    "options": {
+      "flavor": "supreme",
+      "size": "3 pack"
+    },
+    "picked": {
+      "flavor": "supreme",
+      "size": "3 pack"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4399,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 26.849581724914135,
+    "cap": 60.0,
+    "options": {
+      "size": "5x-large"
+    },
+    "picked": {
+      "size": "5x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5339,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 14.99,
+    "cap": 50.0,
+    "options": {
+      "size": "large"
+    },
+    "picked": {
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5650,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 5.99,
+    "cap": 40.0,
+    "options": {
+      "scent": "fresh",
+      "size": "10.6 fl oz (pack of 1)"
+    },
+    "picked": {
+      "scent": "fresh",
+      "size": "10.6 fl oz (pack of 1)"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3728,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 219.99,
+    "cap": 250.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1806,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.69,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5642,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.99,
+    "cap": 40.0,
+    "options": {
+      "color": "grey"
+    },
+    "picked": {
+      "color": "grey"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5132,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 967.76,
+    "cap": 980.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6674,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.49,
+    "cap": 40.0,
+    "options": {
+      "color": "navy",
+      "fit type": "women",
+      "size": "3x-large"
+    },
+    "picked": {
+      "color": "navy",
+      "fit type": "women",
+      "size": "3x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3586,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 20.366588564712483,
+    "cap": 50.0,
+    "options": {
+      "color": "gray",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "gray",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6590,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.95,
+    "cap": 50.0,
+    "options": {
+      "color": "beige",
+      "size": "42\"w x 54\"l"
+    },
+    "picked": {
+      "color": "beige",
+      "size": "42\"w x 54\"l"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 122,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 24.569544029403023,
+    "cap": 50.0,
+    "options": {
+      "color": "wine",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "wine",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4348,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 68.99,
+    "cap": 90.0,
+    "options": {
+      "color": "grey"
+    },
+    "picked": {
+      "color": "grey"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 203,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 219.99,
+    "cap": 240.0,
+    "options": {
+      "size": "5-light"
+    },
+    "picked": {
+      "size": "5-light"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4031,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2852,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 30.0,
+    "options": {
+      "fit type": "women",
+      "size": "small"
+    },
+    "picked": {
+      "fit type": "women",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2685,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.99,
+    "cap": 20.0,
+    "options": {
+      "color": "purple"
+    },
+    "picked": {
+      "color": "purple"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4000,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 117.99,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4080,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 245.0,
+    "cap": 280.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4870,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.99,
+    "cap": 60.0,
+    "options": {
+      "size": "3pcs"
+    },
+    "picked": {
+      "size": "3pcs"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6569,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.95,
+    "cap": 50.0,
+    "options": {
+      "size": "small"
+    },
+    "picked": {
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5568,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3344,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 5.3257169440656655,
+    "cap": 20.0,
+    "options": {
+      "color": "d-gray",
+      "size": "small"
+    },
+    "picked": {
+      "color": "d-gray",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3074,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 43.59,
+    "cap": 70.0,
+    "options": {
+      "color": "multi 3",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "multi 3",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5653,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 25.696497851318746,
+    "cap": 60.0,
+    "options": {
+      "size": "xx-large"
+    },
+    "picked": {
+      "size": "xx-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6173,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 89.99,
+    "cap": 120.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6003,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 151.7,
+    "cap": 180.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 937,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 565.71,
+    "cap": 590.0,
+    "options": {
+      "size": "twin"
+    },
+    "picked": {
+      "size": "twin"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2386,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 25.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3460,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 45.99,
+    "cap": 60.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5115,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 63.95,
+    "cap": 100.0,
+    "options": {
+      "size": "15.7'' x 1.25''"
+    },
+    "picked": {
+      "size": "15.7'' x 1.25''"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 277,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 147.42,
+    "cap": 160.0,
+    "options": {
+      "color": "accent bronze"
+    },
+    "picked": {
+      "color": "accent bronze"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3379,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 40.0,
+    "options": {
+      "color": "black",
+      "fit type": "women",
+      "size": "small"
+    },
+    "picked": {
+      "color": "black",
+      "fit type": "women",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2970,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 25.99,
+    "cap": 50.0,
+    "options": {
+      "color": "coffee brown",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "coffee brown",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2304,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 65.99,
+    "cap": 100.0,
+    "options": {
+      "color": "antique wood"
+    },
+    "picked": {
+      "color": "antique wood"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1289,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 36.99,
+    "cap": 70.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5194,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.0,
+    "cap": 40.0,
+    "options": {
+      "style": "lagom travel kit"
+    },
+    "picked": {
+      "style": "lagom travel kit"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4097,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 18.891126213262307,
+    "cap": 50.0,
+    "options": {
+      "color": "red",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "red",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4973,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 129.99,
+    "cap": 160.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6903,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.74285119252631,
+    "cap": 40.0,
+    "options": {
+      "color": "grey",
+      "size": "large"
+    },
+    "picked": {
+      "color": "grey",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5325,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 25.99,
+    "cap": 60.0,
+    "options": {
+      "color": "navy",
+      "fit type": "men",
+      "size": "large"
+    },
+    "picked": {
+      "color": "navy",
+      "fit type": "men",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1687,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.99,
+    "cap": 30.0,
+    "options": {
+      "color": "heather grey",
+      "fit type": "women",
+      "size": "3x-large"
+    },
+    "picked": {
+      "color": "heather grey",
+      "fit type": "women",
+      "size": "3x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6347,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 14.99,
+    "cap": 50.0,
+    "options": {
+      "color": "black",
+      "size": "x-large"
+    },
+    "picked": {
+      "color": "black",
+      "size": "x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4822,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 99.99,
+    "cap": 130.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1228,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 26.74537481220038,
+    "cap": 40.0,
+    "options": {
+      "color": "plain black",
+      "size": "small"
+    },
+    "picked": {
+      "color": "plain black",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1495,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.95,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4615,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 272.1,
+    "cap": 310.0,
+    "options": {
+      "color": "blue",
+      "size": "full",
+      "style": "contemporary"
+    },
+    "picked": {
+      "color": "blue",
+      "size": "full",
+      "style": "contemporary"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2123,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.07,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1584,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.99,
+    "cap": 20.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5905,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 149.97,
+    "cap": 170.0,
+    "options": {
+      "size": "120x40x40cm"
+    },
+    "picked": {
+      "size": "120x40x40cm"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2409,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 125.06608006409479,
+    "cap": 140.0,
+    "options": {
+      "color": "boulder",
+      "size": "11.5"
+    },
+    "picked": {
+      "color": "boulder",
+      "size": "11.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5035,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 47.618933726582675,
+    "cap": 60.0,
+    "options": {
+      "color": "black",
+      "size": "10"
+    },
+    "picked": {
+      "color": "black",
+      "size": "10"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2415,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.21,
+    "cap": 50.0,
+    "options": {
+      "color": "red"
+    },
+    "picked": {
+      "color": "red"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5379,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 319.0,
+    "cap": 340.0,
+    "options": {
+      "color": "espresso + beige 9"
+    },
+    "picked": {
+      "color": "espresso + beige 9"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3215,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 74.95,
+    "cap": 110.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3726,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 331.77,
+    "cap": 350.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4802,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4703,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 159.99,
+    "cap": 190.0,
+    "options": {
+      "color": "black"
+    },
+    "picked": {
+      "color": "black"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6235,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 1847.0,
+    "cap": 1000000,
+    "options": {
+      "color": "gs2900b",
+      "size": "small"
+    },
+    "picked": {
+      "color": "gs2900b",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6258,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 77.99,
+    "cap": 100.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6085,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 120.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3010,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 63.0,
+    "cap": 90.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3506,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 242.99,
+    "cap": 280.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6470,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 24.2117739468876,
+    "cap": 60.0,
+    "options": {
+      "color": "green-charcoal",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "green-charcoal",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2171,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 30.0,
+    "options": {
+      "color": "set-b"
+    },
+    "picked": {
+      "color": "set-b"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2136,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.527106520326072,
+    "cap": 40.0,
+    "options": {
+      "color": "victory crimson",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "victory crimson",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2976,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 46.99,
+    "cap": 80.0,
+    "options": {
+      "size": "unisex medium"
+    },
+    "picked": {
+      "size": "unisex medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5204,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 14.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4797,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.8,
+    "cap": 40.0,
+    "options": {
+      "color": "red",
+      "size": "3x-large"
+    },
+    "picked": {
+      "color": "red",
+      "size": "3x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4457,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 109.99,
+    "cap": 130.0,
+    "options": {
+      "color": "dark grey",
+      "style": "pu leather"
+    },
+    "picked": {
+      "color": "dark grey",
+      "style": "pu leather"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3883,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 49.642044212951596,
+    "cap": 80.0,
+    "options": {
+      "color": "navy",
+      "size": "36w x 32l"
+    },
+    "picked": {
+      "color": "navy",
+      "size": "36w x 32l"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5291,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 170.99,
+    "cap": 190.0,
+    "options": {
+      "color": "cute pink"
+    },
+    "picked": {
+      "color": "cute pink"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2971,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 12.95,
+    "cap": 40.0,
+    "options": {
+      "color": "light blue",
+      "size": "small"
+    },
+    "picked": {
+      "color": "light blue",
+      "size": "small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6403,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 20.66757047892422,
+    "cap": 60.0,
+    "options": {
+      "color": "gold 2",
+      "size": "large"
+    },
+    "picked": {
+      "color": "gold 2",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5159,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 24.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 97,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 37.99,
+    "cap": 70.0,
+    "options": {
+      "color": "black",
+      "size": "9.5"
+    },
+    "picked": {
+      "color": "black",
+      "size": "9.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4480,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.92,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 800,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 47.99,
+    "cap": 70.0,
+    "options": {
+      "size": "unisex 2xl"
+    },
+    "picked": {
+      "size": "unisex 2xl"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4793,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 699.95,
+    "cap": 730.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4126,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.87,
+    "cap": 40.0,
+    "options": {
+      "size": "01"
+    },
+    "picked": {
+      "size": "01"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2623,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 11.69,
+    "cap": 30.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3479,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 36.73,
+    "cap": 70.0,
+    "options": {
+      "color": "windshield kit",
+      "style": "squeeze"
+    },
+    "picked": {
+      "color": "windshield kit",
+      "style": "squeeze"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6535,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 39.738122360154584,
+    "cap": 60.0,
+    "options": {
+      "color": "blue | gray",
+      "item shape": "runner",
+      "size": "7 ft 8 in x 10 ft 7 in"
+    },
+    "picked": {
+      "color": "blue | gray",
+      "item shape": "runner",
+      "size": "7 ft 8 in x 10 ft 7 in"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4939,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.879978052551033,
+    "cap": 50.0,
+    "options": {
+      "color": "a-gray",
+      "size": "5x-large"
+    },
+    "picked": {
+      "color": "a-gray",
+      "size": "5x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1518,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1068,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 23.99,
+    "cap": 60.0,
+    "options": {
+      "color": "royal blue | white",
+      "fit type": "women",
+      "size": "medium"
+    },
+    "picked": {
+      "color": "royal blue | white",
+      "fit type": "women",
+      "size": "medium"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6456,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 14.99,
+    "cap": 30.0,
+    "options": {
+      "color": "pink"
+    },
+    "picked": {
+      "color": "pink"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3829,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 23.745924744950763,
+    "cap": 50.0,
+    "options": {
+      "color": "green whirlpool",
+      "size": "xx-large"
+    },
+    "picked": {
+      "color": "green whirlpool",
+      "size": "xx-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5105,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 15.99,
+    "cap": 50.0,
+    "options": {
+      "color": "red",
+      "size": "6.5"
+    },
+    "picked": {
+      "color": "red",
+      "size": "6.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3416,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 130.0,
+    "options": {
+      "color": "red",
+      "size": "512mb"
+    },
+    "picked": {
+      "color": "red",
+      "size": "512mb"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 525,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 55.99,
+    "cap": 90.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 543,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.99,
+    "cap": 40.0,
+    "options": {
+      "size": "3.5 ounce"
+    },
+    "picked": {
+      "size": "3.5 ounce"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1644,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 80.95,
+    "cap": 110.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3131,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 39.45,
+    "cap": 70.0,
+    "options": {
+      "size": "60 feet"
+    },
+    "picked": {
+      "size": "60 feet"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4011,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5723,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 149.99,
+    "cap": 170.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3595,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 16.99,
+    "cap": 40.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6318,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 704.0,
+    "cap": 740.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4173,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 34.53969089118391,
+    "cap": 60.0,
+    "options": {
+      "color": "white | black",
+      "size": "8"
+    },
+    "picked": {
+      "color": "white | black",
+      "size": "8"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6885,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 13.6467957437714,
+    "cap": 30.0,
+    "options": {
+      "color": "xnj-tshirt335-navy",
+      "size": "large"
+    },
+    "picked": {
+      "color": "xnj-tshirt335-navy",
+      "size": "large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 2113,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 9.476590123243408,
+    "cap": 20.0,
+    "options": {
+      "color": "a-green",
+      "size": "3x-large"
+    },
+    "picked": {
+      "color": "a-green",
+      "size": "3x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1857,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 159.99,
+    "cap": 190.0,
+    "options": {
+      "style": "15x60 uhd binoculars"
+    },
+    "picked": {
+      "style": "15x60 uhd binoculars"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3285,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 138.49,
+    "cap": 170.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6376,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 5.99,
+    "cap": 20.0,
+    "options": {
+      "color": "orange"
+    },
+    "picked": {
+      "color": "orange"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3646,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 120.0,
+    "options": {
+      "color": "yellow",
+      "size": "tag 4xl = us 16"
+    },
+    "picked": {
+      "color": "yellow",
+      "size": "tag 4xl = us 16"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6846,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 22.99,
+    "cap": 50.0,
+    "options": {
+      "color": "baby blue",
+      "fit type": "youth",
+      "size": "x-small"
+    },
+    "picked": {
+      "color": "baby blue",
+      "fit type": "youth",
+      "size": "x-small"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4163,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 99.99,
+    "cap": 130.0,
+    "options": {
+      "size": "twin"
+    },
+    "picked": {
+      "size": "twin"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 41,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 34.99,
+    "cap": 60.0,
+    "options": {
+      "color": "gray",
+      "size": "90x40cm"
+    },
+    "picked": {
+      "color": "gray",
+      "size": "90x40cm"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5088,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 17.986839839319153,
+    "cap": 50.0,
+    "options": {
+      "color": "#1 black green",
+      "size": "32"
+    },
+    "picked": {
+      "color": "#1 black green",
+      "size": "32"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4655,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 40.0,
+    "options": {
+      "color": "white"
+    },
+    "picked": {
+      "color": "white"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5584,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 10.95,
+    "cap": 40.0,
+    "options": {
+      "color": "blue-donut"
+    },
+    "picked": {
+      "color": "blue-donut"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 1203,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 7.722451540781341,
+    "cap": 30.0,
+    "options": {
+      "color": "b-bk3",
+      "size": "4x-large"
+    },
+    "picked": {
+      "color": "b-bk3",
+      "size": "4x-large"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3214,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 21.99,
+    "cap": 60.0,
+    "options": {
+      "color": "glod"
+    },
+    "picked": {
+      "color": "glod"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 5610,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 1579.0,
+    "cap": 1000000,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 653,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 120.0,
+    "options": {
+      "size": "13.5"
+    },
+    "picked": {
+      "size": "13.5"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 4389,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 19.99,
+    "cap": 50.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6888,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 237.0,
+    "cap": 260.0,
+    "options": {
+      "color": "walnut"
+    },
+    "picked": {
+      "color": "walnut"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6447,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 6.99,
+    "cap": 30.0,
+    "options": {
+      "color": "beige",
+      "size": "9"
+    },
+    "picked": {
+      "color": "beige",
+      "size": "9"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 161,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6295,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 458.84,
+    "cap": 490.0,
+    "options": {},
+    "picked": {},
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 3801,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 100.0,
+    "cap": 140.0,
+    "options": {
+      "color": "120ml"
+    },
+    "picked": {
+      "color": "120ml"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  },
+  {
+    "idx": 6061,
+    "stopped": "click[buy now]",
+    "score": 1.0,
+    "done": true,
+    "price": 32.0,
+    "cap": 70.0,
+    "options": {
+      "scent": "fragrance free"
+    },
+    "picked": {
+      "scent": "fragrance free"
+    },
+    "target": true,
+    "matched": true,
+    "won": true
+  }
+]

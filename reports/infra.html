@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebShop 在线训练对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f5;color:#132d34;font:16px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:970px;margin:auto;padding:4vw 4vw 48px}h1{font-size:clamp(24px,4vw,38px);margin:8px 0}
+p{color:#49606a}small{letter-spacing:.13em;color:#087267}select{font:inherit;padding:6px 12px;border:1px solid #8ea2aa;border-radius:5px;background:white;color:inherit}
+nav,.summary,.legend{display:flex;flex-wrap:wrap;gap:14px;margin:20px 0}section,article{background:white;padding:20px;border-radius:10px}
+article{flex:1 1 140px}b{display:block;font-size:24px}.legend{gap:18px;font-size:14px}.legend i{display:inline-block;width:14px;height:11px;margin-right:5px}
+.gen{background:#0d7c70}.upd{background:#4b6bb8}.pub{background:#df8c36}.tok{background:#6248a0}
+.row{display:grid;grid-template-columns:42px 1fr;align-items:center;padding:9px 0;border-top:1px solid #e7eded}
+.track{display:grid;grid-template-columns:24px 1fr 76px;align-items:center;font-size:13px;gap:4px}.track>div{display:flex;background:#f1f5f5;height:14px}
+.track>span:last-child{text-align:right}label{display:grid;gap:4px;font-size:14px}h2{margin:0;font-size:19px}
+</style><main>
+<small>WEBSHOP ・ QWEN2.5-1.5B ・ 2 × L40S</small>
+<h1>在线 GRPO 每一步的时间花在哪</h1>
+<p>每张卡独立训练，按任务批配对，轮换哪张卡启用优化。每个柱条代表一次实际更新。悬停可查看阶段耗时。</p>
+<nav><label>实验<select id="axis"><option value="rollout">多轮调度</option><option value="publication">权重发布</option></select></label>
+<label>比较指标<select id="metric"><option value="iteration_s">整步耗时</option><option value="rollout_s">采样耗时</option><option value="generated">生成 token 数</option></select></label>
+<label>敏感性检查<select id="skip"><option value="0">保留所有配对</option></select></label></nav>
+<div class="summary" id="summary"></div><section>
+<h2 id="heading"></h2><div class="legend" id="legend"></div><div id="chart"></div>
+</section><p id="note"></p>
+<p>整步计时覆盖采样、训练更新和一次权重发布，排除恢复、落盘和评测。两路的实际生成长度和后续策略会变化。移除一对用于检查敏感性，正式结论使用全部配对。</p>
+</main><script>
+const data={"publication": [{"step": 13, "optimized_gpu": 1, "iteration_s": [59.514375631231815, 56.39860597811639], "rollout_s": [32.47670944407582, 31.713769788853824], "update_s": [20.327402472961694, 21.5276147890836], "publish_s": [6.710263714194298, 3.157221400178969], "turns": [140, 145], "generated": [16373, 17690], "prompt_tokens": [136666, 138801]}, {"step": 14, "optimized_gpu": 0, "iteration_s": [70.62110162666067, 71.12534714303911], "rollout_s": [36.08036269573495, 39.46450133621693], "update_s": [27.52928471704945, 28.745432943105698], "publish_s": [7.011454213876277, 2.915412863716483], "turns": [193, 200], "generated": [25026, 26726], "prompt_tokens": [186121, 203509]}, {"step": 15, "optimized_gpu": 0, "iteration_s": [73.21568081574515, 65.2345449756831], "rollout_s": [38.28626715391874, 35.44724904606119], "update_s": [29.070875823963434, 27.691946908831596], "publish_s": [5.8585378378629684, 2.0953490207903087], "turns": [152, 170], "generated": [20983, 20341], "prompt_tokens": [191766, 199327]}, {"step": 16, "optimized_gpu": 1, "iteration_s": [61.080297843087465, 67.98424818692729], "rollout_s": [31.163422156125307, 38.90696572093293], "update_s": [23.711145745124668, 27.300863423850387], "publish_s": [6.20572994183749, 1.7764190421439707], "turns": [135, 163], "generated": [16882, 21372], "prompt_tokens": [162062, 177897]}, {"step": 17, "optimized_gpu": 1, "iteration_s": [78.11479110876098, 45.193330571986735], "rollout_s": [42.478673917707056, 26.51923003187403], "update_s": [29.131403863895684, 16.931653284933418], "publish_s": [6.5047133271582425, 1.742447255179286], "turns": [187, 129], "generated": [25918, 15188], "prompt_tokens": [192255, 112386]}, {"step": 18, "optimized_gpu": 0, "iteration_s": [65.48076921980828, 53.26374375121668], "rollout_s": [35.380191379692405, 32.964145040139556], "update_s": [24.143883659038693, 19.1863313568756], "publish_s": [5.956694181077182, 1.1132673542015254], "turns": [149, 124], "generated": [21553, 18142], "prompt_tokens": [162309, 118721]}, {"step": 19, "optimized_gpu": 0, "iteration_s": [63.41196782514453, 68.63586233789101], "rollout_s": [33.37389960605651, 37.706274814903736], "update_s": [24.06400491297245, 29.532440133858472], "publish_s": [5.974063306115568, 1.3971473891288042], "turns": [160, 187], "generated": [21036, 24573], "prompt_tokens": [158172, 192139]}, {"step": 20, "optimized_gpu": 1, "iteration_s": [51.43226279364899, 62.28999884100631], "rollout_s": [27.6499256757088, 34.70947294868529], "update_s": [17.773667503148317, 25.611292524263263], "publish_s": [6.00866961479187, 1.9692333680577576], "turns": [132, 175], "generated": [17224, 23186], "prompt_tokens": [113286, 164187]}], "rollout": [{"step": 13, "optimized_gpu": 1, "iteration_s": [65.07451694412157, 50.21915317699313], "rollout_s": [36.874516826123, 22.087936003226787], "update_s": [25.45317094027996, 25.32678591273725], "publish_s": [2.7468291777186096, 2.8044312610290945], "turns": [145, 179], "generated": [18794, 22410], "prompt_tokens": [158665, 166857]}, {"step": 14, "optimized_gpu": 0, "iteration_s": [69.29799843393266, 49.86458802781999], "rollout_s": [38.748934341128916, 19.21313387574628], "update_s": [28.93095887778327, 29.38620927510783], "publish_s": [1.6181052150204778, 1.2652448769658804], "turns": [191, 201], "generated": [26140, 25151], "prompt_tokens": [198359, 193543]}, {"step": 15, "optimized_gpu": 0, "iteration_s": [75.87368046818301, 48.351541108917445], "rollout_s": [40.17403506906703, 18.467849696986377], "update_s": [33.918862849939615, 28.550812067929655], "publish_s": [1.7807825491763651, 1.3328793440014124], "turns": [186, 162], "generated": [23653, 19016], "prompt_tokens": [238451, 190911]}, {"step": 16, "optimized_gpu": 1, "iteration_s": [72.24719323311001, 44.91058983327821], "rollout_s": [36.59768824093044, 19.15026894537732], "update_s": [33.71933698421344, 23.71909604081884], "publish_s": [1.930168007966131, 2.0412248470820487], "turns": [182, 140], "generated": [24032, 19108], "prompt_tokens": [200195, 138224]}, {"step": 17, "optimized_gpu": 1, "iteration_s": [75.86127312993631, 53.264411138836294], "rollout_s": [39.389529534149915, 20.646539832931012], "update_s": [34.39719582768157, 30.203251506201923], "publish_s": [2.0745477681048214, 2.4146197997033596], "turns": [165, 165], "generated": [21301, 21169], "prompt_tokens": [170022, 159440]}, {"step": 18, "optimized_gpu": 0, "iteration_s": [78.52534075407311, 50.85837382916361], "rollout_s": [44.56053263600916, 23.833531603217125], "update_s": [31.457675631158054, 24.826679905876517], "publish_s": [2.5071324869059026, 2.1981623200699687], "turns": [155, 130], "generated": [22616, 17259], "prompt_tokens": [162170, 135868]}, {"step": 19, "optimized_gpu": 0, "iteration_s": [71.01663301233202, 62.480660152155906], "rollout_s": [38.266062076203525, 23.45613539032638], "update_s": [30.14653924992308, 36.78385876957327], "publish_s": [2.604031686205417, 2.240665992256254], "turns": [161, 180], "generated": [20838, 22888], "prompt_tokens": [158180, 197215]}, {"step": 20, "optimized_gpu": 1, "iteration_s": [68.82235639216378, 52.18640559818596], "rollout_s": [38.2167250639759, 22.69726880127564], "update_s": [28.129258821252733, 26.809217263013124], "publish_s": [2.4763725069351494, 2.6799195338971913], "turns": [143, 137], "generated": [19117, 16607], "prompt_tokens": [139728, 131586]}]}, el=id=>document.getElementById(id)
+const parts={rollout_s:['采样','gen'],update_s:['训练更新','upd'],publish_s:['发布','pub'],generated:['生成 token','tok']}
+function setOptions(){
+ const skip=el('skip')
+ skip.length=1
+ for(const p of data[el('axis').value])skip.add(new Option('去掉第 '+p.step+' 步',p.step))
+ skip.value='0'
+ draw()
+}
+function draw(){
+ const axis=el('axis').value,k=el('metric').value
+ const rows=data[axis].filter(p=>p.step!==Number(el('skip').value))
+ const keys=k==='iteration_s'?['rollout_s','update_s','publish_s']:[k]
+ const max=Math.max(...rows.flatMap(x=>x[k]))
+ const sum=i=>rows.reduce((s,p)=>s+p[k][i],0)
+ const fmt=n=>k==='generated'?n.toLocaleString('zh-CN'):n.toFixed(2)+' s'
+ const change=(sum(1)/sum(0)-1)*100
+ el('summary').innerHTML=[['A 累计',fmt(sum(0))],['B 累计',fmt(sum(1))],['B 相对 A 变化',(change>0?'+':'')+change.toFixed(2)+'%']].map(([name,val])=>'<article>'+name+'<b>'+val+'</b></article>').join('')
+ el('heading').textContent=axis==='rollout'?'A 逐轮同步　 B 独立推进':'A 每次新建　 B 复用共享文件'
+ el('legend').innerHTML=keys.map(key=>'<span><i class="'+parts[key][1]+'"></i>'+parts[key][0]+'</span>').join('')
+ el('chart').innerHTML=rows.map(p=>'<div class="row"><strong>'+p.step+'</strong><div>'+[0,1].map(i=>'<div class="track"><span>'+['A','B'][i]+'</span><div>'+keys.map(key=>'<span class="'+parts[key][1]+'" title="'+parts[key][0]+' '+fmt(p[key][i])+'" style="width:'+100*p[key][i]/max+'%"></span>').join('')+'</div><span>'+fmt(p[k][i])+'</span></div>').join('')+'</div></div>').join('')
+ el('note').textContent='当前展示 '+rows.length+' 对更新。'+(axis==='rollout'?'两组都复用共享文件。':'两组都按轮同步采样。')
+}
+el('axis').onchange=setOptions
+el('metric').onchange=el('skip').onchange=draw
+setOptions()
+</script></html>
